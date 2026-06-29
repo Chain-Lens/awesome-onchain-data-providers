@@ -1,5 +1,23 @@
 {
-  "generated_at": "2026-05-02T06:59:34.802Z",
-  "intent_count": 0,
-  "intents": []
+  "generated_at": "2026-06-29T01:04:08.510Z",
+  "intent_count": 1,
+  "intents": [
+    {
+      "slug": "block-lottos",
+      "name": "Block Lottos",
+      "category": "specialized",
+      "website": "https://blocklottos.com/",
+      "contact": "https://blocklottos.com/contact",
+      "preferred_task_types": [
+        "lottery_stats",
+        "draw_history",
+        "jackpot_data",
+        "ad_inventory"
+      ],
+      "listing_status": "not_listed",
+      "listing_url": null,
+      "register_url": "https://chainlens.pelicanlab.dev/register?provider=block-lottos",
+      "source_attestation": "https://blocklottos.com/openapi.json"
+    }
+  ]
 }
