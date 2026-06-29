@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-05-02T06:59:34.802Z",
-  "provider_count": 10,
+  "generated_at": "2026-06-29T01:04:08.510Z",
+  "provider_count": 11,
   "providers": [
     {
       "name": "Alchemy",
@@ -78,6 +78,41 @@
       "last_verified": "2026-05-02",
       "source_attestation": "https://docs.bitquery.io/docs/blockchain/introduction/",
       "file": "providers/bitquery.json"
+    },
+    {
+      "name": "Block Lottos",
+      "slug": "block-lottos",
+      "category": "specialized",
+      "subcategory": "Onchain lottery and draw data API",
+      "description": "Provides public REST and OpenAPI endpoints for Polygon and Base lottery stats, draw history, jackpot data, advertising routes, and ticket transaction preparation.",
+      "website": "https://blocklottos.com/",
+      "docs": "https://blocklottos.com/api-docs",
+      "pricing_model": "free",
+      "supported_chains": [
+        "Polygon",
+        "Base"
+      ],
+      "api_types": [
+        "rest"
+      ],
+      "self_hostable": false,
+      "official_contact": "https://blocklottos.com/contact",
+      "added_date": "2026-06-29",
+      "last_verified": "2026-06-29",
+      "source_attestation": "https://blocklottos.com/openapi.json",
+      "chainlens": {
+        "wants_listing": true,
+        "contact": "https://blocklottos.com/contact",
+        "preferred_task_types": [
+          "lottery_stats",
+          "draw_history",
+          "jackpot_data",
+          "ad_inventory"
+        ],
+        "listing_status": "not_listed",
+        "listing_url": null
+      },
+      "file": "providers/block-lottos.json"
     },
     {
       "name": "Chainlink",
