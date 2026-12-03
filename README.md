@@ -11,7 +11,7 @@ Maintained by [ChainLens](https://chainlens.pelicanlab.dev/).
 Data is structured as JSON under [`/providers`](./providers) for programmatic access;
 this README is auto-generated.
 
-**10 providers · 10 listed contacts · last updated 2026-05-02**
+**11 providers · 10 listed contacts · last updated 2026-12-03**
 
 Want your API to be executable by agents? Add provider metadata here with a PR,
 then use [ChainLens registration](https://chainlens.pelicanlab.dev/register) for
@@ -70,6 +70,7 @@ endpoint, price, output schema, payout address, and wallet claim.
 
 | Provider | Chains | Pricing | Self-hostable | ChainLens |
 |----------|--------|---------|---------------|-----------|
+| [Melega Space Public Read API (Beta)](./providers/melega-space.json) | Unknown | Unknown | Unknown | [List](https://chainlens.pelicanlab.dev/register?provider=melega-space) |
 | [Moralis](./providers/moralis.json) | EVM, Solana | freemium | No | [List](https://chainlens.pelicanlab.dev/register?provider=moralis) |
 
 ## Contributing

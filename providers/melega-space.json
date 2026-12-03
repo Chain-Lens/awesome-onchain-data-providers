@@ -1,0 +1,13 @@
+{
+  "name": "Melega Space Public Read API (Beta)",
+  "slug": "melega-space",
+  "category": "specialized",
+  "subcategory": "Web3 discovery and market observation",
+  "description": "Keyless read-only beta API for Web3 project discovery and market observation snapshots with freshness metadata. Reasonable non-commercial polling with source attribution.",
+  "website": "https://melega.space/",
+  "docs": "https://melega.space/developers",
+  "api_types": ["rest"],
+  "added_date": "2026-12-03",
+  "last_verified": "2026-12-03",
+  "source_attestation": "https://melega.space/api/public/platform/catalogue"
+}
